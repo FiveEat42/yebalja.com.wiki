@@ -20,6 +20,7 @@
 ## :pushpin: Git
 - [How to block merging before code reviews](https://help.github.com/en/enterprise/2.13/user/articles/enabling-required-reviews-for-pull-requests)
 - [Complete list of emoji](https://help.github.com/en/enterprise/2.13/user/articles/enabling-required-reviews-for-pull-requests)
+- [Git-Flow : git branch strategy](https://woowabros.github.io/experience/2017/10/30/baemin-mobile-git-branch-strategy.html)
 
 <br>
 
