@@ -1,1 +1,0 @@
-4E stands for information of software education "for everyone"
