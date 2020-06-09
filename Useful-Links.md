@@ -12,3 +12,5 @@
 - [Complete list of emoji](https://help.github.com/en/enterprise/2.13/user/articles/enabling-required-reviews-for-pull-requests)
 ## :pushpin: Express
 - [생활코딩 Express](https://opentutorials.org/course/3370)
+## :pushpin: Hosting
+- [AWS EC2](https://aws.amazon.com/ko/free/?all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc)
