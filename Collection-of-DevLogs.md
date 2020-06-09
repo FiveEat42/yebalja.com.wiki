@@ -15,7 +15,7 @@
 
 ---
 
-### :paw_prints: Decide.
+### :paw_prints: Decided.
 
 #### Meeting
 
