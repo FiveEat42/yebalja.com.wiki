@@ -13,7 +13,7 @@
 
 ## 1. Why did we start this project?
 
-- For `aspiring software developer`, too much information is on the internet .
+- For `aspiring software developers`, too much information is on the internet .
 - So we provide useful information for those developers in our site.
 
 ## 2. Feature
