@@ -56,7 +56,12 @@
 - 이슈작성부터 pull request를 통한 코드리뷰, kanban board로 업무 프로세스 관리 
 - [토의를 통한 깃 컨벤션 수립](https://github.com/4Eat42/yebalja.com/wiki/Conventions)
 
+## 역할분배
 
+- 태혁님 : ~~작성
+- 미혜님 : ~~작성
+- 대현님 : ~~작성
+- 성상님 : ~~작성
 
 ## 할 일
 
