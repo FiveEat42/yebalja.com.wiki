@@ -17,7 +17,7 @@
 
 - `Issue` should focus on **Troubleshooting**. (ex. conflict)
 - `PR` should focus on **Solution**. (ex. Subfile generation)
-- `Reviewer Approved` PR is performed by the author.
+- `Reviewer Approved` PR is merged by the author.
 
 ### 1.3. Code Review
 
