@@ -13,5 +13,5 @@
 ## :pushpin: Express
 - [생활코딩 Express](https://opentutorials.org/course/3370)
 ## :pushpin: Hosting
-- [AWS EC2](https://aws.amazon.com/ko/free/?all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc)
+- [AWS EC2 등록](https://aws.amazon.com/ko/free/?all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc)
 - [AWS EC2를 이용한 호스팅설정](https://cinema4dr12.tistory.com/741)
