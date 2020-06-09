@@ -1,3 +1,69 @@
+## 09 June (Tue)
+
+### :paw_prints: Learned.
+
+- Learned the roles and functions of github elements while writing issues, pull request and kanban board.
+
+---
+
+### :paw_prints:  Thinking.
+
+- Have to decide about painting main page.
+  - Default calendar standard is YEARLY form.
+- Have to establish guideline of how to progress of project after DB, server development.
+- Have to make to a  discussion for Dev Environment.
+
+---
+
+### :paw_prints: Decide.
+
+#### Meeting
+
+- Start : From 15 June 20, exception of weekend 
+- Time : 10:00 ~ 
+- Location: youthzone, Gaepo-dong, Gangnam-gu, Seoul 
+- Purpose : codereview, conference
+
+#### Establishing a wiki guideline.
+
+- Intergrated management of links to sharing useful links page on the Wiki.
+
+- Write dev-logs in one document and manage them in order of date.
+- As a rule, issues, pull requests and comments should be written in English. Wiki be written in English and Korean versions.
+- Automatic deletion is not performed to keep branches or delete them freely.
+
+#### GitHub Cooperation environment setting
+
+- Work process is managed by issue, pull request, and kanban board.
+- Established  [Git convention](https://github.com/4Eat42/yebalja.com/wiki/Conventions) through discussion.
+
+#### Part
+
+- taelee42 : Wrote a our service introduction page.
+- 365kim : designed Wiki and page structure ,gathered useful links.
+- hidaehyunlee: Wrote Git and code conventions. 
+- seongsangCHO : Wrote this dev-log.
+
+#### To do
+
+- Understand web, server and database.
+  - NODE.JS lecture Learning
+    - [node.JS](https://opentutorials.org/course/3332)
+    - [node.JS express](https://opentutorials.org/course/3370)
+  - Database lecture Learning
+    - [mysql basics](https://opentutorials.org/course/3161)
+    - [node.JS using mysql](https://opentutorials.org/course/3347)
+      +Additional learing links
+      [HTML](https://opentutorials.org/course/3084)
+      [CSS](https://opentutorials.org/course/3086)
+      [JS](https://opentutorials.org/course/3085)
+- Until the meeting (15 June (Mon), 5 tracks are implemented and pull requests are created.
+  - Design while learning individual Database or for page .
+  - Server implementation and running server.
+- Let's write it from issue to pull request to get used to it!
+
+---
+
 ## 6월 9일 (화)
 
 ### :paw_prints: 배웠습니다.
