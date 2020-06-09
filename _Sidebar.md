@@ -2,7 +2,7 @@ __1. Introduction__
 - [Yebalja.com](https://github.com/4Eat42/yebalja.com/wiki/Yebalja.com)
 
 __2. About 5E__
-- [Team 5E]https://github.com/FiveEat42/yebalja.com/wiki/Team-5E
+- [Team 5E](https://github.com/FiveEat42/yebalja.com/wiki/Team-5E)
 - [Dev Env'](https://github.com/4Eat42/yebalja.com/wiki/Development-Environment)
 - [Conventions](https://github.com/4Eat42/yebalja.com/wiki/Conventions)
 
