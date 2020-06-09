@@ -1,6 +1,6 @@
 ## 1. Git Convention
 
-커밋 메세지는 영어로, 이슈, 풀리퀘, 위키는 영어/한글을 병기한다.
+`Commit Message`는 영문으로, `Issue / Pull Request / Wiki`는 영문과 한글을 병기한다.
 
 #### 1.1. Commit Message
 
