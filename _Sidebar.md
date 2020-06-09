@@ -1,13 +1,13 @@
 __1. Introduction__
 - [Yebalja.com](https://github.com/4Eat42/yebalja.com/wiki/Yebalja.com)
 
-__2. About 4E__
-- [Team 4E](https://github.com/4Eat42/yebalja.com/wiki/Team-4E)
+__2. About 5E__
+- [Team 5E](https://github.com/4Eat42/yebalja.com/wiki/Team-4E)
 - [Dev Env'](https://github.com/4Eat42/yebalja.com/wiki/Development-Environment)
 - [Conventions](https://github.com/4Eat42/yebalja.com/wiki/Conventions)
 
 __3. Dev log__
-- [Timeline] _Ctrl+click_
+- [Timeline](https://docs.google.com/spreadsheets/d/1wWLF3vMi655IZUV0sBrItizn24Pd0nGPDffO9lTlEqY/edit#gid=136791574) _Ctrl+click_
 - [Collection of DevLogs](https://github.com/4Eat42/yebalja.com/wiki/Collection-of-DevLogs)
 
 __4. Useful links__
