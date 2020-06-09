@@ -10,6 +10,11 @@
 ---
 
 <br>
+
 ## 1. Why did we start this project?
-- For aspiring Software Developer, too much information is on the internet .
+
+- For `aspiring software developer`, too much information is on the internet .
 - So we provide useful information for those developers in our site.
+
+## 2. Feature
+- As of now, we are making the feature provides schedule and details of `free bootcamp in Korea`
