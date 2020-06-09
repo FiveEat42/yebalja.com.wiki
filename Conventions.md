@@ -35,7 +35,10 @@ All project progress is managed by the Khanban board.
 - `Reviewer Approved` : Reviewer Approved and waiting Merge.
 - `Done` : Merge completed and issues resolved
 
+### 1.5. Branch
 
+- Set the Branch name to `Function/42login`. (ex. `reademe/taelee`)
+- It starts with a lowercase letter.
 
 ## 2. Code Convention
 
@@ -82,6 +85,9 @@ All project progress is managed by the Khanban board.
 - `Reviewer Approved` : 리뷰어 승인 및 merge 대기중
 - `Done` : merge 완료 및 이슈 해결
 
+### 1.5. Branch
 
+- 브랜치 이름은 `기능/42login` 으로 설정한다. (ex. `reademe/taelee`)
+- 소문자로 시작한다.
 
 ## 2. Code Convention
