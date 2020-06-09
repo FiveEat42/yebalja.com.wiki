@@ -5,7 +5,7 @@
 ### 1.1. Commit Message
 
 - Write it down in the form of **an instruction statement**.
-- omit an article.
+- Omit an article.
 - Use only the following verbs as much as possible
   - `Fix` : Use if incorrect behavior has been corrected.
   - `Add` : Use when there are additional codes or tests, examples, documents, etc.
@@ -22,7 +22,7 @@
 ### 1.3. Code Review
 
 - Code that has not been reviewed cannot be merged to master.
-- Four Code reviews are required per each PR.
+- Four code reviews are required per each PR. (So, basically all people other than who wrote the code)
 
 ### 1.4. Kanban Board
 
