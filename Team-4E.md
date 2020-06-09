@@ -1,1 +1,1 @@
-TAEHYUK DAEHYUN SEONGSANG MIHYE
+4E stands for information of software education "for everyone"
