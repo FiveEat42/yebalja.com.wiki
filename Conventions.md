@@ -1,6 +1,6 @@
 ## 1. Git Convention
 
-`Comit Message` is written in English, and `Issue / Pull Request / Wiki` is written in both English and Korean.
+- `Commit Message` is written in English, and `Issue / Pull Request / Wiki` is written in both English and Korean.
 
 ### 1.1. Commit Message
 
@@ -21,12 +21,12 @@
 
 ### 1.3. Code Review
 
-- Code previews should be given to at least three people in principle.
-- Code that has not been reviewed cannot be merge to master.
+- Code that has not been reviewed cannot be merged to master.
+- Four Code reviews are required per each PR.
 
 ### 1.4. Kanban Board
 
-All project progress is managed by the Khanban board.
+All project progress is managed by the Kanban board.
 
 - `To do` : New Issue.
 - `In Progress` : Issue resolution in progress. (writing code, etc.)
@@ -39,18 +39,18 @@ All project progress is managed by the Khanban board.
 
 - Set the Branch name to `Function/42login`. (ex. `reademe/taelee`)
 - It starts with a lowercase letter.
+<br>
 
 ## 2. Code Convention
-
-
+  - (To be discussed)
+<br>
+<br>
 
 ---
 
-
-
 ## 1. Git Convention
 
-`Commit Message`는 영문으로, `Issue / Pull Request / Wiki`는 영문과 한글을 병기한다.
+- `Commit Message`는 영문으로, `Issue / Pull Request / Wiki`는 영문과 한글을 병기한다.
 
 ### 1.1. Commit Message
 
@@ -71,8 +71,8 @@ All project progress is managed by the Khanban board.
 
 ### 1.3. Code Review
 
-- 코드리뷰는 세 명 이상에게 받는 것을 원칙으로 한다.
 - 리뷰를 받지 않은 코드는 master에 merge 할 수 없다.
+- 코드리뷰는 4명에게 받는 것을 원칙으로 한다.
 
 ### 1.4. Kanban Board
 
@@ -89,5 +89,7 @@ All project progress is managed by the Khanban board.
 
 - 브랜치 이름은 `기능/42login` 으로 설정한다. (ex. `reademe/taelee`)
 - 소문자로 시작한다.
+<br>
 
 ## 2. Code Convention
+  - (작성 예정)
