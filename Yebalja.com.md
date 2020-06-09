@@ -1,5 +1,5 @@
 ## 1. What is "Yebalja(예발자)"?
-- Yebalja(예발자) is abbreviate word of Yebi gaebalja(예비 개발자).
+- Yebalja(예발자) is abbreviation of Yebi gaebalja(예비 개발자).
 - Yebi gaebalja(예비 개발자) means aspiring software developer.
 <br>
 
