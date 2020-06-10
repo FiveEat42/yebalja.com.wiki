@@ -15,3 +15,4 @@ __4. Useful links__
 - [nodeJS](https://github.com/4Eat42/yebalja.com/wiki/Useful-Links)
 - [Database](https://github.com/4Eat42/yebalja.com/wiki/Useful-Links)
 - [Git](https://github.com/4Eat42/yebalja.com/wiki/Useful-Links)
+- [Idea Note](https://docs.google.com/document/d/1UkFRz8v7zZA_cxjC7aHwfs2YcoK_d0yVNOILsuxb_lM/edit)
