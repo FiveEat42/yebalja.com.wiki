@@ -1,15 +1,14 @@
 ## 1. What is "Yebalja"?
-- __Yebalja__ (or Yebigaebalja) means ___aspiring software developer___ in Korean.
+- __Yebalja__ (or Yebigaebalja) is a newly coined term that we came up with, meaning an ___aspiring software developer___.
 <br>
 
-## 2. Why did we start this project?
-- Although there are more than enough information available on the Internet, ___aspiring software developers___ tend to have difficulty in finding a decent learning opportunity.
-- We thought this is because they have not got used to searching what they are looking for or even don't know what kinds of opportunities are available for them.
-- __`Yebalja.com`__ will be a quick and simple solution for them to get the education opportunity and successfully start a career as a junior developer.
+## 2. Reasons for initiating this project
+- Due to excess information, ___aspiring software developers___ tend to have difficulties in finding decent learning opportunities, not even aware of what options are available for them.
+- __`Yebalja.com`__ attempts to help beginners to successfully build their careers as junior developers by offering the right information.
 <br>
 
 ## 3. Features
-- __`Yebalja.com`__ provides key information of ___Free Bootcamp___ in Korea at a glance.
+- __`Yebalja.com`__ provides a quick summary of selected ___Free Bootcamps___ in Korea and their details at a glance.
 <br>
 <br>
 
