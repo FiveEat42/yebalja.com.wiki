@@ -1,7 +1,5 @@
 ## :pushpin: JavaScript
-- [The Modern JavaScript Tutorial](https://javascript.info/) 
-    - JavaScript의 교과서 같은 사이트 어려운 개념 정리된거 찾아야할때 좋아요 
-    - 영문인데 왼쪽위에 EN을 KO로 바꾸면 80~90% 한글화 돼있어요
+- [The Modern JavaScript Tutorial](https://javascript.info/) (JavaScript Reference site)
 
 <br>
 
