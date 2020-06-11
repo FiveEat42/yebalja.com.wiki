@@ -4,7 +4,7 @@
 
 ### 1.1. Commit Message
 
-- Commit messages use **imperative tense**.
+- `Commit message` uses **imperative tense**.
 - Articles are omitted.
 - The following types of messages are highly recommended:
   - `Fix` : when a bug has been corrected.
