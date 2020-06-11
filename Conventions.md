@@ -4,41 +4,41 @@
 
 ### 1.1. Commit Message
 
-- Write it down in the form of **an instruction statement**.
-- Omit an article.
-- Use only the following verbs as much as possible
-  - `Fix` : Use if incorrect behavior has been corrected.
-  - `Add` : Use when there are additional codes or tests, examples, documents, etc.
-  - `Remove` : Use when a code is deleted.
-  - `Refactor` : Use when there is a front correction.
-- For other messages, refer to the [English dictionary for commit message](https://blog.ull.im/engineering/2019/03/10/logs-on-git.html).
+- Commit messages use **imperative tense**.
+- Articles are omitted.
+- The following types of messages are highly recommended:
+  - `Fix` : when a bug has been corrected.
+  - `Add` : when additional features are added (codes, tests, examples, documents, etc.)
+  - `Remove` : when a code is deleted.
+  - `Refactor` : when the code's internal structure is modified without altering its external behavior. (no bug fixes or added features)
+- For other types, refer to the [English dictionary for commit message](https://blog.ull.im/engineering/2019/03/10/logs-on-git.html).
 
 ### 1.2. Issue / Pull Request
 
-- `Issue` should focus on **Troubleshooting**. (ex. conflict)
-- `PR` should focus on **Solution**. (ex. Subfile generation)
+- `Issue` titles focus on **Problems**. (ex. conflict)
+- `PR` titles focus on **Solutions**. (ex. Subfile generation)
 - `Reviewer Approved` PR is merged by the author.
 
 ### 1.3. Code Review
 
-- Code that has not been reviewed cannot be merged to master.
-- Four code reviews are required per each PR. (So, basically all people other than who wrote the code)
+- A code cannot be merged without being reviewed.
+- Four approvals are required for the merge.
 
 ### 1.4. Kanban Board
 
-All project progress is managed by the Kanban board.
+All the tasks are managed in the Kanban Board.
 
 - `To do` : New Issue.
 - `In Progress` : Issue resolution in progress. (writing code, etc.)
-  - The issue card, which started resolution work, moves directly here and shares the work status with the team members.
-- `Review In Progress` : PR application and waiting.
-- `Reviewer Approved` : Reviewer Approved and waiting Merge.
+  - Bring a new issue card to share the work status with the team members.
+- `Review In Progress` : Pull request waiting for approvals.
+- `Reviewer Approved` : Approved and waiting to be merged.
 - `Done` : Merge completed and issues resolved
 
 ### 1.5. Branch
 
-- Set the Branch name to `Function/42login`. (ex. `reademe/taelee`)
-- It starts with a lowercase letter.
+- Branch names are in the form of `Function/42login`. (ex. `readme/taelee`)
+- Branch names begin with lowercase letters.
 <br>
 
 ## 2. Code Convention
@@ -87,7 +87,7 @@ All project progress is managed by the Kanban board.
 
 ### 1.5. Branch
 
-- 브랜치 이름은 `기능/42login` 으로 설정한다. (ex. `reademe/taelee`)
+- 브랜치 이름은 `기능/42login` 으로 설정한다. (ex. `readme/taelee`)
 - 소문자로 시작한다.
 <br>
 
