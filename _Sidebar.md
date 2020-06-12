@@ -12,7 +12,7 @@ __3. Dev log__
 
 __4. Useful links__
 
-- [nodeJS & express](https://github.com/4Eat42/yebalja.com/wiki/Useful-Links)
+- [nodeJS & express](https://github.com/FiveEat42/yebalja.com/wiki/Useful-Links#pushpin-nodejs--express)
 - [JavaScript](https://github.com/FiveEat42/yebalja.com/wiki/Useful-Links#pushpin-javascript)
 - [Database](https://github.com/FiveEat42/yebalja.com/wiki/Useful-Links#pushpin-database)
 - [Hosting](https://github.com/FiveEat42/yebalja.com/wiki/Useful-Links#pushpin-hosting)
