@@ -1,10 +1,5 @@
 ## 09 June (Tue)
 
-### :paw_prints: Learned.
-
-- Learned the roles and functions of github elements while writing issues, pull request and kanban board.
-
----
 
 ### :paw_prints:  Thinking.
 
@@ -12,6 +7,12 @@
   - Default calendar standard is YEARLY form.
 - Have to establish guideline of how to progress of project after DB, server development.
 - Have to make to a  discussion for Dev Environment.
+
+---
+
+### :paw_prints: Learned.
+
+- Learned the roles and functions of github elements while writing issues, pull request and kanban board.
 
 ---
 
@@ -68,14 +69,18 @@
 
 ## 6월 9일 (화)
 
-### :paw_prints: 배웠습니다.
-- 이슈, 풀 리퀘스트, 칸반보드를 작성해보며 github 요소들의 기능과 역할을 알게되었습니다.
----
+
 ### :paw_prints:  고민중입니다.
 - 메인페이지 출력에 대하여 결정해야합니다. 
   - 기본은 연간을 기준으로 출력합니다.
 - DB, 서버 구현 및 구동 개발 이후에는 어떻게 진행할지 가이드라인을 수립해야합니다.
 - 개발환경에 대한 토의가 필요합니다.
+---
+
+### :paw_prints: 배웠습니다.
+
+- 이슈, 풀 리퀘스트, 칸반보드를 작성해보며 github 요소들의 기능과 역할을 알게되었습니다.
+
 ---
 ### :paw_prints: 결정했습니다.
 #### 모임
