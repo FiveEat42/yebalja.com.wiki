@@ -1,8 +1,3 @@
-## :pushpin: JavaScript
-- [The Modern JavaScript Tutorial](https://javascript.info/) (JavaScript Reference site)
-
-<br>
-
 ## :pushpin: nodeJS & Express
 - [Node.js Official Documentation](https://nodejs.org/dist/latest-v12.x/docs/api/console.html)
 - [한 눈에 끝내는 Node.js](https://edu.goorm.io/lecture/557/%ED%95%9C-%EB%88%88%EC%97%90-%EB%81%9D%EB%82%B4%EB%8A%94-node-js)
@@ -11,6 +6,12 @@
 - [node.js 연동](https://velog.io/@secho/node.js-04-js%EC%97%90%EC%84%9C%EC%9D%98-DB%EC%97%B0%EB%8F%99-%EB%B0%8F-%ED%85%8C%EC%8A%A4%ED%8A%B8mysql-workbench-nodejs)
 - [Design Pattern - MVC](https://m.blog.naver.com/jhc9639/220967034588)
 - [MVC Design Pattern with Node,Express](https://blog.naver.com/PostView.nhn?blogId=psj9102&logNo=221282415870&categoryNo=40&parentCategoryNo=0&viewDate=&currentPage=1&postListTopCurrentPage=1&from=postView)
+
+<br>
+
+## :pushpin: JavaScript
+- [The Modern JavaScript Tutorial](https://javascript.info/) (JavaScript Reference site)
+
 <br>
 
 ## :pushpin: Database
