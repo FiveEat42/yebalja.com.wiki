@@ -6,7 +6,7 @@
 - [node.js 연동](https://velog.io/@secho/node.js-04-js%EC%97%90%EC%84%9C%EC%9D%98-DB%EC%97%B0%EB%8F%99-%EB%B0%8F-%ED%85%8C%EC%8A%A4%ED%8A%B8mysql-workbench-nodejs)
 - [Design Pattern - MVC](https://m.blog.naver.com/jhc9639/220967034588)
 - [MVC Design Pattern with Node,Express](https://blog.naver.com/PostView.nhn?blogId=psj9102&logNo=221282415870&categoryNo=40&parentCategoryNo=0&viewDate=&currentPage=1&postListTopCurrentPage=1&from=postView)
-
+- [라우팅 모듈화](http://blog.naver.com/PostView.nhn?blogId=pjok1122&logNo=221545746540&parentCategoryNo=&categoryNo=32&viewDate=&isShowPopularPosts=false&from=postView)
 <br>
 
 ## :pushpin: JavaScript
