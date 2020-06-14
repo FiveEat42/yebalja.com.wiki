@@ -81,5 +81,3 @@
     - Let's write it from issue to pull request to get used to it!
 <br>
 <br>
-
----
