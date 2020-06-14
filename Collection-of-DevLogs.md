@@ -2,7 +2,7 @@ _Click the period to show/hide_
 <br>
 
 <details>
-<summary> <b>2020. 06.29 ~ 07.05</b>  </summary>
+<summary> <b>2020. 06. 29. ~ 07. 05.</b>  </summary>
 <div markdown="1">
 
 　(Will be updated)
@@ -12,7 +12,7 @@ _Click the period to show/hide_
 
 
 <details>
-<summary> <b>2020. 06.22 ~ 06.28</b>  </summary>
+<summary> <b>2020. 06. 22. ~ 06. 28.</b>  </summary>
 <div markdown="1">
 
 　(Will be updated)
@@ -22,7 +22,7 @@ _Click the period to show/hide_
 
 
 <details>
-<summary> <b>2020. 06.15 ~ 06.21</b>  </summary>
+<summary> <b>2020. 06. 15. ~ 06. 21.</b>  </summary>
 <div markdown="1">
 
 　(Will be updated)
@@ -32,7 +32,7 @@ _Click the period to show/hide_
 
 
 <details>
-<summary> <b>2020. 06.08 ~ 06.14</b>  </summary>
+<summary> <b>2020. 06. 08. ~ 06. 14.</b>  </summary>
 <div markdown="1">
 
 ## 12 June (Fri)
