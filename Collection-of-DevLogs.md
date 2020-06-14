@@ -1,3 +1,42 @@
+## 12 June (Fri)
+
+### :paw_prints:Thinking.
+
+**Design a DB for the YEALY schedule page**
+
+- Have to decide how to divide Fron and Back-end teams and which parts to take on.
+- In Front-end part, Have to decide whether implement all of the parts purely using HTML, CSS or using bootstrap and library.
+- Have to decide whether to use template such as jade, pug or ejs for view. 
+
+---
+
+### :paw_prints:Learned.
+
+- Using express ,I found that code is compact and I can simplify the connection with the database.
+- Can integrate mysql in nodeJS and process the data through query statements.
+- Can write HTML, CSS using JavaScript.
+- Can write table and understand elements(th, tr, td).
+- Understanding MVC patterns
+
+---
+
+### :paw_prints:Decided.
+
+- Tue - Sat, screen sharing is progressed through google hangout untill 10AM to 17PM, so we can respond anytime.
+- Efficient development is conducted using design pattern.
+- Until next monday, the common learning part is completed and development begins
+
+#### Dev env
+
+- Framework : nodeJS express
+- Language : JavaScript
+- Database : mysql
+- Database tool : workbench
+
+---
+
+---
+
 ## 6월 12일 (금)
 
 ### :paw_prints:고민입니다.
