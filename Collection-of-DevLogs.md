@@ -124,6 +124,8 @@ _Click the period to show/hide dev logs_
 
 <br>
 <br>
+<br>
+<br>
 
 _해당날짜를 클릭하시면 개발일지를 볼 수 있습니다_
 
