@@ -7,6 +7,7 @@
 - [Design Pattern - MVC](https://m.blog.naver.com/jhc9639/220967034588)
 - [MVC Design Pattern with Node,Express](https://blog.naver.com/PostView.nhn?blogId=psj9102&logNo=221282415870&categoryNo=40&parentCategoryNo=0&viewDate=&currentPage=1&postListTopCurrentPage=1&from=postView)
 - [라우팅 모듈화](http://blog.naver.com/PostView.nhn?blogId=pjok1122&logNo=221545746540&parentCategoryNo=&categoryNo=32&viewDate=&isShowPopularPosts=false&from=postView)
+- [express에서의 쿼리문 작성법](https://junspapa-itdev.tistory.com/10)
 <br>
 
 ## :pushpin: JavaScript
