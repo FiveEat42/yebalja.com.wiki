@@ -1,8 +1,8 @@
-_Click the period to show/hide_
+_Click the period to show/hide dev logs_
 <br>
 
 <details>
-<summary> <b>2020. 06. 29. ~ 07. 05.</b>  </summary>
+<summary> <b> 29 June ~ 05 July </b>  </summary>
 <div markdown="1">
 
 　(Will be updated)
@@ -12,7 +12,7 @@ _Click the period to show/hide_
 
 
 <details>
-<summary> <b>2020. 06. 22. ~ 06. 28.</b>  </summary>
+<summary> <b> 22 June ~ 28 June </b>  </summary>
 <div markdown="1">
 
 　(Will be updated)
@@ -22,7 +22,7 @@ _Click the period to show/hide_
 
 
 <details>
-<summary> <b>2020. 06. 15. ~ 06. 21.</b>  </summary>
+<summary> <b> 15 June ~ 21 June </b>  </summary>
 <div markdown="1">
 
 　(Will be updated)
@@ -32,7 +32,7 @@ _Click the period to show/hide_
 
 
 <details>
-<summary> <b>2020. 06. 08. ~ 06. 14.</b>  </summary>
+<summary> <b> 08 June ~ 14 June </b>  </summary>
 <div markdown="1">
 
 ## 12 June (Fri)
@@ -125,10 +125,10 @@ _Click the period to show/hide_
 <br>
 <br>
 
-_날짜를 클릭해주세요_
+_해당날짜를 클릭하시면 개발일지를 볼 수 있습니다_
 
 <details>
-<summary> <b>2020. 06. 29. ~ 07. 05.</b>  </summary>
+<summary> <b> 06월 29일 ~ 07월 05일 </b>  </summary>
 <div markdown="1">
 
 　(업데이트 예정입니다)
@@ -137,7 +137,7 @@ _날짜를 클릭해주세요_
 </details>
 
 <details>
-<summary> <b>2020. 06. 22. ~ 06. 28.</b>  </summary>
+<summary> <b> 06월 22일 ~ 06월 28일</b>  </summary>
 <div markdown="1">
 
 　(업데이트 예정입니다)
@@ -146,7 +146,7 @@ _날짜를 클릭해주세요_
 </details>
 
 <details>
-<summary> <b>2020. 06. 15. ~ 06. 21.</b>  </summary>
+<summary> <b> 06월 15일 ~ 06월 21일 </b>  </summary>
 <div markdown="1">
 
 　(업데이트 예정입니다)
@@ -155,7 +155,7 @@ _날짜를 클릭해주세요_
 </details>
 
 <details>
-<summary> <b>2020. 06. 08. ~ 06. 14.</b>  </summary>
+<summary> <b> 06월 08일 ~ 06월 14일</b>  </summary>
 <div markdown="1">
 
 ## 6월 12일 (금)
