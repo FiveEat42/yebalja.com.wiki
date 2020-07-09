@@ -59,7 +59,7 @@ The color picking rule provides several variations of **secondary** and **accent
 
 ### 4. Application Samples
 
-- App design color in Yebalja's color scheme
+- App design in Yebalja's color scheme
 
 <img src="https://user-images.githubusercontent.com/52592748/87011381-cb9cde80-c202-11ea-8310-843ca14d9b60.png" width="400" /> 
 
