@@ -5,6 +5,7 @@ __2. About 5E__
 - [Team 5E](https://github.com/FiveEat42/yebalja.com/wiki/Team-5E)
 - [Dev Env'](https://github.com/4Eat42/yebalja.com/wiki/Development-Environment)
 - [Conventions](https://github.com/4Eat42/yebalja.com/wiki/Conventions)
+- [Color Scheme](http://github.com/4Eat42/yebalja.com/wiki/Color-Scheme
 
 __3. Dev log__
 - [Timeline](https://docs.google.com/spreadsheets/d/1wWLF3vMi655IZUV0sBrItizn24Pd0nGPDffO9lTlEqY/edit#gid=136791574) _Ctrl+click_
