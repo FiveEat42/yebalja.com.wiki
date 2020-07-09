@@ -2,7 +2,7 @@
 
 - Yebalja's **primary color** `#4A91F5` represents trust and liberty.
 - Yebalja's color scheme follows [simple rules](https://digitalsynopsis.com/design/how-to-apply-color-to-user-interface/) on achieving the best **secondary** and **accent** colors based on a **primary** color.
-- **Primary**: `#4A91F5`
+  - **Primary**: `#4A91F5`
   - **Secondary**: `#F2F8FF`
   - **Accent**: `#4DF0FF`
 - These colors are recommended to be applied in a 60%, 30%, 10% ratio
