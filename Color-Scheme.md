@@ -1,6 +1,6 @@
 ## 1. Yebalja's Color Scheme
 
-- Yebalja's color scheme follows [simple rules](https://digitalsynopsis.com/design/how-to-apply-color-to-user-interface/) on achieving the best **secondary** and **accent** colors based on a **primary** color of our choice.
+- Yebalja's color scheme follows [simple rules](https://digitalsynopsis.com/design/how-to-apply-color-to-user-interface/) on achieving the best **secondary** and **accent** colors based on a **primary** color.
 
   - **Primary**: `#4A91F5`
   - **Secondary**: `#F2F8FF`
