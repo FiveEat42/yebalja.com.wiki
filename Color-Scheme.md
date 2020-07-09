@@ -18,13 +18,13 @@
 <br>
 
 ### 2. Color Scheme Variations
-The color picking rule provides several variations of secondary and accent colors
+The color picking rule provides several variations of **secondary** and **accent** colors
 
 <img src="https://user-images.githubusercontent.com/52592748/87039105-a4a5d300-c229-11ea-85e7-d463ccc59cc2.png" width="400" />
 
   - **Secondary** options
     - `#E6EBF2`
-    - `#F2F8FF` - Yebalja's secondary
+    - `#F2F8FF` - Yebalja's **secondary**
     - `#DAE4F2`
     - `#E5F0FF`
 
@@ -32,7 +32,7 @@ The color picking rule provides several variations of secondary and accent color
   - **Accent** options
     - `#5C4DFF`
     - `#7A4DFF`
-    - `#4DF0FF` - Yebalja's accent
+    - `#4DF0FF` - Yebalja's **accent**
     - `#4DFFF0`
 
 
