@@ -45,6 +45,7 @@ The color picking rule provides several variations of secondary and accent color
 
 ### 3. Additional Colors
 - Additional Colors can also be picked from the gradient stretching from `#89F7FE` to `#66A6FF`
+- Yebalja's **primary** was selected from this gradient.
 
 <img src="https://user-images.githubusercontent.com/52592748/87015755-c9d61980-c208-11ea-89b8-2465c18e80e6.png" width="400" /> 
 
@@ -58,7 +59,7 @@ The color picking rule provides several variations of secondary and accent color
 
 ### 4. Application
 
-- App design color Yebalja's color scheme
+- App design color in Yebalja's color scheme
 
 <img src="https://user-images.githubusercontent.com/52592748/87011381-cb9cde80-c202-11ea-8310-843ca14d9b60.png" width="400" /> 
 
