@@ -2,7 +2,7 @@
 
 - Yebalja's **primary color** `#4A91F5` represents trust and liberty.
 - Yebalja's color scheme follows [simple rules](https://digitalsynopsis.com/design/how-to-apply-color-to-user-interface/) on achieving the best **secondary** and **accent** colors based on a **primary** color.
-  - **Primary**: `#4A91F5`
+- **Primary**: `#4A91F5`
   - **Secondary**: `#F2F8FF`
   - **Accent**: `#4DF0FF`
 - These colors are recommended to be applied in a 60%, 30%, 10% ratio
@@ -16,7 +16,7 @@
 
 ## 2. Color Scheme Variations
 
-The color picking rule provides several variations of **secondary** and **accent** colors
+The color picking rule provides variations of **secondary** and **accent** colors enriching the color scheme
 
 <img src="https://user-images.githubusercontent.com/52592748/87039105-a4a5d300-c229-11ea-85e7-d463ccc59cc2.png" width="400" />
 
@@ -91,7 +91,7 @@ The color picking rule provides several variations of **secondary** and **accent
 
 ## 2. 풍부한 색상 테마
 
-색조합 규칙은 다양한 **secondary** 와 **accent** 색상들을 제안하여 더욱 풍부한 색상 테마를 가능하게 합니다.
+색조합 규칙은 다양한 **secondary** 와 **accent** 색상들을 제안하여 더욱 풍부한 색상 테마가 가능합니다.
 
 <img src="https://user-images.githubusercontent.com/52592748/87039105-a4a5d300-c229-11ea-85e7-d463ccc59cc2.png" width="400" />
 
