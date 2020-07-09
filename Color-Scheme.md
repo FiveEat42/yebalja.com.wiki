@@ -1,4 +1,4 @@
-### 1. Yebalja's Color Scheme
+## 1. Yebalja's Color Scheme
 
 - Yebalja's color scheme follows [simple rules](https://digitalsynopsis.com/design/how-to-apply-color-to-user-interface/) on achieving the best **secondary** and **accent** colors based on a **primary** color of our choice.
 
@@ -13,11 +13,9 @@
 
 <br><br>
 
----
 
-<br>
 
-### 2. Color Scheme Variations
+## 2. Color Scheme Variations
 The color picking rule provides several variations of **secondary** and **accent** colors
 
 <img src="https://user-images.githubusercontent.com/52592748/87039105-a4a5d300-c229-11ea-85e7-d463ccc59cc2.png" width="400" />
@@ -38,12 +36,9 @@ The color picking rule provides several variations of **secondary** and **accent
 
 <br><br>
 
----
-
-<br>
 
 
-### 3. Additional Colors
+## 3. Additional Colors
 - Additional Colors can also be picked from the gradient stretching from `#89F7FE` to `#66A6FF`
 - Yebalja's **primary** was selected from this gradient.
 
@@ -52,12 +47,9 @@ The color picking rule provides several variations of **secondary** and **accent
 
 <br><br>
 
----
-
-<br>
 
 
-### 4. Application Samples
+## 4. Application Samples
 
 - App design in Yebalja's color scheme
 
