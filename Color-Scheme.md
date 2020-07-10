@@ -58,7 +58,7 @@ The color picking rule provides variations of **secondary** and **accent** color
 
 <br><br>
 
-- Web page design with colors selected from the gradient including **primary color** (Timeline color)
+- Web page design with colors selected from the gradient (Timeline bar elements)
 
 <img src="https://user-images.githubusercontent.com/52592748/87014895-b9716f00-c207-11ea-84b8-451dbe319e4f.png" width="800" />
 
