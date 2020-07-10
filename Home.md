@@ -11,6 +11,7 @@ Welcome to the yebalja.com wiki!
 - [Team 5E](https://github.com/FiveEat42/yebalja.com/wiki/Team-5E)
 - [Dev Env'](https://github.com/4Eat42/yebalja.com/wiki/Development-Environment)
 - [Conventions](https://github.com/4Eat42/yebalja.com/wiki/Conventions)
+- [Color Scheme](https://github.com/4Eat42/yebalja.com/wiki/Color-Scheme)
 
 <br>
 
