@@ -1,5 +1,5 @@
 ## 1. What is "Yebalja"?
-- __Yebalja__ (or Yebigaebalja) is a newly coined term that we came up with, meaning an ___aspiring software developer___.
+- __Yebalja__ (or Yebigaebalja) is a newly coined term that Yebalja.com came up with, referring to ___aspiring software developer___ in Korean.
 <br>
 
 ## 2. Reasons for initiating this project
