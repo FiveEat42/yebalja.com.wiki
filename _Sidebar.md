@@ -19,4 +19,3 @@ __4. Useful links__
 - [Hosting](https://github.com/FiveEat42/yebalja.com/wiki/Useful-Links#pushpin-hosting)
 - [Front-end](https://github.com/FiveEat42/yebalja.com/wiki/Useful-Links#pushpin-front-end)
 - [Git](https://github.com/FiveEat42/yebalja.com/wiki/Useful-Links#pushpin-git)
-- [Idea Note](https://docs.google.com/document/d/1UkFRz8v7zZA_cxjC7aHwfs2YcoK_d0yVNOILsuxb_lM/edit)
