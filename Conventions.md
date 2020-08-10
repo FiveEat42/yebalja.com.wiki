@@ -11,6 +11,7 @@
   - `Add` : when additional features are added (codes, tests, examples, documents, etc.)
   - `Remove` : when a code is deleted.
   - `Refactor` : when the code's internal structure is modified without altering its external behavior. (no bug fixes or added features)
+  - `Modify` : when changes other than above are made
 - For other types, refer to the [English dictionary for commit message](https://blog.ull.im/engineering/2019/03/10/logs-on-git.html).
 
 ### 1.2. Issue / Pull Request
@@ -61,6 +62,7 @@ All the tasks are managed in the Kanban Board.
   - `Add` : 코드나 테스트, 예제, 문서 등의 추가가 있을 때 사용한다.
   - `Remove` : 코드의 삭제가 있을 때 사용한다.
   - `Refactor` : 전면 수정이 있을 때 사용한다.
+  - `Modify` : 상기 수정사항 이외의 수정이 있을 때 사용한다.
 - 이것 외 메세지는 [commit message 영어사전](https://blog.ull.im/engineering/2019/03/10/logs-on-git.html)을 참고하여 작성한다.
 
 ### 1.2. Issue / Pull Request
