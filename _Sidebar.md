@@ -9,7 +9,6 @@ __2. About 5E__
 
 __3. Dev log__
 - [Timeline](https://docs.google.com/spreadsheets/d/1wWLF3vMi655IZUV0sBrItizn24Pd0nGPDffO9lTlEqY/edit#gid=136791574) _Ctrl+click_
-- [Collection of DevLogs](https://github.com/4Eat42/yebalja.com/wiki/Collection-of-DevLogs)
 
 __4. Useful links__
 
